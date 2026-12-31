@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<!--
+  Copyright (c) 2026 Bollineni Nanda Kishor. All rights reserved.
+  No permission is granted to copy, modify, distribute or use this file, in
+  whole or in part, without prior written permission from the copyright holder.
+  Contact: kishorboll2004@gmail.com
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollineni Nanda Kishor | AI Agent Builder &amp; Research Analyst</title>
+    <meta name="description" content="AI agent builder and research analyst. Python, LangGraph, FastAPI, n8n, Make and Retell. Retrieval systems with citation checks, multi-agent workflows with human review, and AI output evaluation.">
+    <meta property="og:title" content="Bollineni Nanda Kishor | AI Agent Builder &amp; Research Analyst">
+    <meta property="og:description" content="I build AI agents that have to show their sources, and I evaluate AI output against rubrics for a living.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bollineni-nanda-kishor.vercel.app">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">BNK.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://drive.google.com/uc?export=download&id=1eZuD8srEj8O_IFRdyLDs9fGE9B83KYp2" target="_blank" rel="noopener" class="nav-resume-btn" download>Resume</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="container hero-container text-center">
+                <div class="profile-img-container reveal">
+                    <div class="profile-glow-ring">
+                        <img src="https://avatars.githubusercontent.com/u/152637437?v=4&amp;s=460" alt="Bollineni Nanda Kishor, AI agent builder and research analyst" class="profile-img" loading="eager">
+                    </div>
+                </div>
+                <div class="hero-content reveal">
+                    <p class="greeting">Hi, I'm</p>
+                    <h1 class="name">Bollineni Nanda Kishor</h1>
+                    <h2 class="title">AI Agent Builder &amp; <span class="gradient-text">Research Analyst</span></h2>
+                    <p class="summary">I build AI agents that have to show their sources: retrieval over published literature with a verifier that withholds any claim it cannot trace to an exact quote, and multi-agent analysis that ends in a human review state. Python and LangGraph, plus automation in n8n, Make and Retell.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal">About <span class="text-white">Me</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="about-grid reveal">
+                    <div class="about-text-box">
+                        <p>I am Bollineni Nanda Kishor, a B.Tech Computer Science student at Lovely Professional University, Punjab. I build AI agents that are accountable for what they say. EvidenceLens answers clinical questions only from licensed Europe PMC case reports and refuses any claim it cannot trace to a quote in a retrieved abstract. CrisisOps runs four specialist agents over real USGS earthquake records and stops at a human review gate instead of approving its own output. Crosscheck pairs a research agent with a second agent whose only job is to catch the first one making things up, and withholds the answer when a claim does not survive.</p>
+                        <p>I also evaluate AI model outputs against structured rubrics across text, code, video and audio, so I judge agent output the way a reviewer would. I work in Python with FastAPI, LangGraph and FAISS, automate workflows in n8n, Make and Retell, and ship with tests, Docker and traced decisions.</p>
+                    </div>
+                    <div class="about-cards">
+                        <div class="about-card">
+                            <span class="card-highlight">B.Tech</span>
+                            <span class="card-desc">Computer Science</span>
+                        </div>
+                        <div class="about-card">
+                            <span class="card-highlight">AI Agents</span>
+                            <span class="card-desc">Python &amp; LangGraph</span>
+                        </div>
+                        <div class="about-card">
+                            <span class="card-highlight">Research</span>
+                            <span class="card-desc">Evidence &amp; Evaluation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Experience</h2>
+                <div class="title-underline"></div>
+
+                <div class="exp-timeline reveal">
+                    <div class="timeline-item exp-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <a class="exp-employer" href="https://www.micro1.ai/" target="_blank" rel="noopener">micro1<i class="fas fa-arrow-up-right-from-square exp-arrow"></i></a>
+                            <div class="exp-role">Video Annotator, Runway Annotations<span class="exp-dates">Oct 2026 – Nov 2026</span></div>
+                            <p class="exp-line">Annotated AI-generated video for the Runway project, tagging shot content and flagging visual, motion and physics errors so the model team could trace where generation failed.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item exp-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <a class="exp-employer" href="https://www.dataannotation.tech/" target="_blank" rel="noopener">DataAnnotation<i class="fas fa-arrow-up-right-from-square exp-arrow"></i></a>
+                            <div class="exp-role">AI Response Evaluation Contributor<span class="exp-dates">Jun 2025 – Nov 2026</span></div>
+                            <p class="exp-line">Reviewed text and multimedia AI output against style, accuracy and quality guidelines, cross-checking submissions before delivery.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item exp-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <a class="exp-employer" href="https://www.prolific.com/" target="_blank" rel="noopener">Prolific<i class="fas fa-arrow-up-right-from-square exp-arrow"></i></a>
+                            <div class="exp-role">Research Participant and AI Output Evaluator<span class="exp-dates">Mar 2025 – Nov 2026</span></div>
+                            <p class="exp-line">Completed structured evaluation studies comparing AI-generated outputs for quality, relevance and correctness under time-boxed conditions.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item exp-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <a class="exp-employer" href="https://outlier.ai/" target="_blank" rel="noopener">Outlier<i class="fas fa-arrow-up-right-from-square exp-arrow"></i></a>
+                            <div class="exp-role">AI Model Evaluator and Trainer<span class="exp-dates">Jan 2025 – Nov 2026</span></div>
+                            <p class="exp-line">Rated model responses across text, code and multimedia against detailed rubrics, scoring accuracy, reasoning quality and consistency, and flagged edge cases to guide retraining.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal text-white">How I Work</h2>
+                <div class="non-tech-skills reveal">
+                    <div class="skill-pill"><span class="dot dot-purple"></span> Persistence</div>
+                    <div class="skill-pill"><span class="dot dot-blue"></span> Goal-Oriented</div>
+                    <div class="skill-pill"><span class="dot dot-pink"></span> Self Awareness</div>
+                    <div class="skill-pill"><span class="dot dot-green"></span> Decision-Making</div>
+                </div>
+
+                <h3 class="column-title" style="text-align:center; width:100%; margin:2.5rem 0 .5rem;">Technical Skills</h3>
+                <div class="tech-skills-grid reveal">
+                    <!-- Languages -->
+                    <div class="tech-column">
+                        <div class="column-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="column-title">Languages &amp; Data</h3>
+                        <div class="tech-list">
+                            <div class="tech-item"><i class="fab fa-python" style="color: #3776ab;"></i> Python</div>
+                            <div class="tech-item"><i class="fas fa-database" style="color: #f29111;"></i> SQL</div>
+                            <div class="tech-item"><i class="fab fa-js" style="color: #f7df1e;"></i> JavaScript</div>
+                            <div class="tech-item"><i class="fas fa-table" style="color: #150458;"></i> Pandas</div>
+                            <div class="tech-item"><i class="fas fa-brain" style="color: #f37626;"></i> scikit-learn</div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks -->
+                    <div class="tech-column highlighted-column">
+                        <div class="column-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3 class="column-title">AI &amp; Agents</h3>
+                        <div class="tech-list">
+                            <div class="tech-item"><i class="fas fa-project-diagram" style="color: #c084fc;"></i> LangGraph</div>
+                            <div class="tech-item"><i class="fas fa-search" style="color: #60a5fa;"></i> RAG &amp; retrieval (FAISS, BM25)</div>
+                            <div class="tech-item"><i class="fas fa-bolt" style="color: #009688;"></i> FastAPI</div>
+                            <div class="tech-item"><i class="fas fa-robot" style="color: #f472b6;"></i> Gemini API</div>
+                            <div class="tech-item"><i class="fas fa-check-double" style="color: #34d399;"></i> Claim &amp; citation verification</div>
+                            <div class="tech-item"><i class="fas fa-clipboard-check" style="color: #fbbf24;"></i> Prompt &amp; eval design</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="tech-column">
+                        <div class="column-icon"><i class="fas fa-wrench"></i></div>
+                        <h3 class="column-title">Automation &amp; Tools</h3>
+                        <div class="tech-list">
+                            <div class="tech-item"><i class="fas fa-sitemap" style="color: #ff6d5a;"></i> n8n</div>
+                            <div class="tech-item"><i class="fas fa-gears" style="color: #a78bfa;"></i> Make</div>
+                            <div class="tech-item"><i class="fas fa-phone" style="color: #22d3ee;"></i> Retell</div>
+                            <div class="tech-item"><i class="fab fa-git-alt" style="color: #f05032;"></i> Git &amp; GitHub</div>
+                            <div class="tech-item"><i class="fab fa-docker" style="color: #2496ed;"></i> Docker</div>
+                            <div class="tech-item"><i class="fas fa-chart-line" style="color: #4c72b0;"></i> Streamlit</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Selected <span class="gradient-text">Work</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="works-list reveal">
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://front-desk-demo-ochre.vercel.app" target="_blank" rel="noopener" title="Open the live demo">AI Front Desk, Jobber Booking</a></h3>
+                            <p class="work-desc">A front desk for a fictional HVAC company that qualifies the caller, answers only from the company's own documents and abstains when they do not cover something, then writes the booking into a live Jobber account as a client, job and visit. The same script runs on Retell.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">FastAPI</span>
+                                <span class="tech-pill">Jobber API</span>
+                                <span class="tech-pill">Retell</span>
+                                <span class="tech-pill">n8n</span>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://front-desk-demo-ochre.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://seller-call-valuation-agent.vercel.app/call" target="_blank" rel="noopener" title="Open the live demo">Seller Call Agent, With the Number Coming From a Separate Service</a></h3>
+                            <p class="work-desc">An outbound seller call that asks its qualifying questions one at a time and can only quote what a separate valuation service returns: the call agent holds no price table of its own, so it has nothing to invent a number from. A mid-call correction ("actually, I&#39;m keeping the charger") goes back to the service and the offer changes with it. Every call writes a record, the document for the next call is generated from that record, and when the service cannot value the item the agent says it cannot make an offer and names the fields it still needs.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">JavaScript</span>
+                                <span class="tech-pill">Node functions</span>
+                                <span class="tech-pill">REST API</span>
+                                <span class="tech-pill">Browser speech</span>
+                                <span class="tech-pill">Call records</span>
+                            </div>
+                            <div class="work-video">
+                                <video controls preload="metadata" playsinline poster="videos/seller-call-agent-walkthrough-poster.jpg">
+                                    <source src="videos/seller-call-agent-walkthrough.mp4" type="video/mp4">
+                                    This browser cannot play the video. <a href="https://seller-call-valuation-agent.vercel.app/call" target="_blank" rel="noopener">Open the live demo</a>.
+                                </video>
+                                <p class="work-video-caption">Narrated walkthrough of the live demo, 1 min 37 s: the agent asks its questions one at a time and reads the number out as soon as the last detail lands, quoting only what the separate valuation service returned; a mid-call correction changes the offer; the generated document shows the cosmetic damage priced and the earlier amounts marked superseded; an item the service cannot value gets no offer at all.</p>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://seller-call-valuation-agent.vercel.app/call" target="_blank" rel="noopener" title="Run a call on the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://clinical-evidence-agent.vercel.app" target="_blank" rel="noopener" title="Open the live demo">EvidenceLens: Clinical Evidence Agent</a></h3>
+                            <p class="work-desc">Answers a clinical research question only from licensed Europe PMC case reports, and withholds any claim it cannot trace to an exact quote in a retrieved abstract. 10/10 tests passing, Docker image included.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">FastAPI</span>
+                                <span class="tech-pill">LangGraph</span>
+                                <span class="tech-pill">FAISS</span>
+                                <span class="tech-pill">RAG</span>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://clinical-evidence-agent.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://crisisops-agent.vercel.app" target="_blank" rel="noopener" title="Open the live demo">CrisisOps: Multi-Agent Disaster Intelligence</a></h3>
+                            <p class="work-desc">Four specialist agents run in parallel over real USGS earthquake records, each publishing its provenance and its explicit omissions, then merge through an audit node into a mandatory human review state.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">LangGraph</span>
+                                <span class="tech-pill">FastAPI</span>
+                                <span class="tech-pill">Multi-agent</span>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://crisisops-agent.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://crosscheck-iota-lac.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Crosscheck: Research Agent and Its Auditor</a></h3>
+                            <p class="work-desc">One agent answers only from the passages it retrieved, and every claim carries the exact span it copied out of its source. A second agent sees one claim and one passage, never the first agent's reasoning, and withholds the whole answer when a claim does not survive the audit.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">Next.js</span>
+                                <span class="tech-pill">Gemini</span>
+                                <span class="tech-pill">RAG</span>
+                                <span class="tech-pill">Evals</span>
+                            </div>
+                            <div class="work-video">
+                                <video controls preload="metadata" playsinline poster="videos/crosscheck-walkthrough-poster.jpg">
+                                    <source src="videos/crosscheck-walkthrough.mp4" type="video/mp4">
+                                    This browser cannot play the video. <a href="https://drive.google.com/file/d/1eZe4xb5c6bU6ajKofwhVMmBlQjYwJmce/view" target="_blank" rel="noopener">Open the walkthrough on Google Drive</a>.
+                                </video>
+                                <p class="work-video-caption">Narrated walkthrough of the live demo, 1 min 35 s: a question answered and marked Verified, every claim checked against the passage it cites; then "Answer it, then plant a false claim", where the planted claim is marked Not supported and the whole answer is withheld; then a question the sources cannot answer, refused instead of guessed.</p>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://crosscheck-iota-lac.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://pothole-detection-and-road-damage-s.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Road Damage Segmentation: Single vs Multi-Scale U-Net</a></h3>
+                            <p class="work-desc">Two segmentation models compared on the same splits: 0.51 mIoU against 0.43 for the baseline, with roughly half the parameters. FastAPI serves the masks side by side and grades severity.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">PyTorch</span>
+                                <span class="tech-pill">OpenCV</span>
+                                <span class="tech-pill">FastAPI</span>
+                                <span class="tech-pill">React</span>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Dec 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://pothole-detection-and-road-damage-s.vercel.app" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="work-row">
+                        <div class="work-main">
+                            <h3 class="work-title"><a href="https://smartplacementscreeningsystem.streamlit.app/" target="_blank" rel="noopener" title="Open the live demo">Smart Placement Screening System</a></h3>
+                            <p class="work-desc">Parses candidate resumes and job-description PDFs, scores them on a weighted composite, then ranks 10,000 synthetic student profiles with a hand-written merge sort and a min-heap Top-K.</p>
+                            <div class="work-tags">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">Streamlit</span>
+                                <span class="tech-pill">Plotly</span>
+                                <span class="tech-pill">Algorithms</span>
+                            </div>
+                        </div>
+                        <div class="work-meta">
+                            <span class="work-date">Aug 2026</span>
+                            <div class="work-links">
+                            <a class="work-live" href="https://smartplacementscreeningsystem.streamlit.app/" target="_blank" rel="noopener" title="Open the live demo">Live<i class="fas fa-play"></i></a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="earlier-work reveal">
+                    <h3>Earlier work</h3>
+                    <ul>
+                            <li><span class="earlier-name">Heart Disease Risk Prediction</span><span class="earlier-stack">scikit-learn, UCI Cleveland dataset</span></li>
+                            <li><span class="earlier-name">Missing Persons Management System</span><span class="earlier-stack">HTML, JavaScript, database</span></li>
+                            <li><span class="earlier-name">Digital Queue Token System</span><span class="earlier-stack">React, Vite, Flask, MongoDB</span></li>
+                            <li><span class="earlier-name">Cloud Fault Attribution and Service Health Monitoring</span><span class="earlier-stack">Python, AWS serverless</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="certifications section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Professional <span class="gradient-text">Certifications</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="cert-grid reveal">
+                    <div class="cert-card highlighted">
+                        <div class="cert-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&h=300&q=80" alt="AWS Certificate" style="width: 100%; height: 180px; object-fit: cover;">
+                            <a href="#" class="cert-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="cert-info">
+                            <h4>AWS Certified Solutions Architect - Associate</h4>
+                            <p class="cert-issuer">Amazon Web Services</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cert-card">
+                        <div class="cert-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1523289333742-be1143f6b766?auto=format&fit=crop&q=80&w=400&h=300" alt="Oracle Certificate" style="width: 100%; height: 180px; object-fit: cover;">
+                            <a href="#" class="cert-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Oracle Cloud Infrastructure Data Science Professional</h4>
+                            <p class="cert-issuer">Oracle</p>
+                            <div class="cert-date"><i class="far fa-calendar-alt"></i> Sep 2025</div>
+                        </div>
+                    </div>
+                    
+                    <div class="cert-card">
+                        <div class="cert-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=400&h=300" alt="Deloitte Certificate" style="width: 100%; height: 180px; object-fit: cover;">
+                            <a href="#" class="cert-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Data Analytics Job Simulation</h4>
+                            <p class="cert-issuer">Deloitte</p>
+                            <div class="cert-date"><i class="far fa-calendar-alt"></i> Sep 2025</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=400&h=300" alt="NPTEL Certificate" style="width: 100%; height: 180px; object-fit: cover;">
+                            <a href="#" class="cert-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Cloud Computing Certification</h4>
+                            <p class="cert-issuer">NPTEL</p>
+                            <div class="cert-date"><i class="far fa-calendar-alt"></i> Apr 2025</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="section-title text-center reveal" style="margin-top: 4rem;">Featured <span class="gradient-text">Achievements</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="achievements-grid reveal">
+                    <div class="achievement-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=400&h=300&q=80" alt="Innovative Energy Patent" style="width: 100%; height: 180px; object-fit: cover;">
+                        </div>
+                        <div class="ach-bottom">
+                            <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+                            <div class="ach-content">
+                                <h4>Innovative Energy Patent</h4>
+                                <p>Filed a patent application for an innovative energy-related technical solution.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&h=300&q=80" alt="Data Pipeline Development" style="width: 100%; height: 180px; object-fit: cover;">
+                        </div>
+                        <div class="ach-bottom">
+                            <div class="ach-icon"><i class="fas fa-database"></i></div>
+                            <div class="ach-content">
+                                <h4>Data Pipeline Development</h4>
+                                <p>Developed a data pipeline for cleaning and visualizing 5K+ records.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=400&h=300&q=80" alt="Competitive Programming" style="width: 100%; height: 180px; object-fit: cover;">
+                        </div>
+                        <div class="ach-bottom">
+                            <div class="ach-icon"><i class="fas fa-code"></i></div>
+                            <div class="ach-content">
+                                <h4>Competitive Programming</h4>
+                                <p>Solved 150+ problems on GFG and strengthened problem-solving ability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Resume Section -->
+        <section id="education" class="education section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal text-white">Education & <span class="gradient-text">Resume</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="edu-resume-grid reveal">
+                    <!-- Timeline -->
+                    <div class="edu-timeline">
+                        <div class="timeline-item">
+                            <div class="tl-dot tl-purple"></div>
+                            <div class="tl-content">
+                                <h3>Bachelor of Technology - Computer Science</h3>
+                                <div class="tl-date">Aug 2023 - Present</div>
+                                <p class="tl-school"><i class="fas fa-graduation-cap"></i> Lovely Professional University, PB, India</p>
+                                <p class="tl-grade">CGPA: 7.00</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="tl-dot tl-purple"></div>
+                            <div class="tl-content">
+                                <h3>Intermediate</h3>
+                                <div class="tl-date">Mar 2023</div>
+                                <p class="tl-school"><i class="fas fa-school"></i> Sri Chaitanya Junior College, AP, India</p>
+                                <p class="tl-grade">Percentage: 84%</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="tl-dot tl-purple"></div>
+                            <div class="tl-content">
+                                <h3>Matriculation</h3>
+                                <div class="tl-date">Mar 2021</div>
+                                <p class="tl-school"><i class="fas fa-school"></i> Sri Srinivasa High School, AP, India</p>
+                                <p class="tl-grade">Percentage: 100%</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Resume CTA Box -->
+                    <div class="resume-cta-box">
+                        <h3>Open to AI agent and research work</h3>
+                        <p>If you are hiring for an AI agent build, an evaluation pipeline or a research role, the resume has the short version: projects, tooling, and what each build had to prove.</p>
+                        <a href="https://drive.google.com/uc?export=download&id=1eZuD8srEj8O_IFRdyLDs9fGE9B83KYp2" target="_blank" rel="noopener" download class="btn-download-large">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="title-underline"></div>
+                
+                <div class="contact-grid reveal">
+                    <!-- Direct contact -->
+                    <div class="contact-form-container">
+                        <h3>Say hello</h3>
+                        <p class="form-sub">Email is fastest. WhatsApp works too if you want a quick reply. I am in India, IST.</p>
+                        <div class="direct-contact">
+                            <a href="mailto:kishorboll2004@gmail.com?subject=Hello%20from%20your%20portfolio" class="btn-submit"><i class="far fa-envelope"></i> Email me</a>
+                            <a href="https://wa.me/918978255855?text=Hi+Kishor%2C+I+saw+your+portfolio+and+would+like+to+talk+about+an+AI+agent+project." target="_blank" rel="noopener" class="btn-submit btn-ghost"><i class="fab fa-whatsapp"></i> Message on WhatsApp</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Info Cards -->
+                    <div class="contact-info-blocks">
+                        <div class="contact-info-header">
+                            <h3>Contact Me</h3>
+                            <p>Feel free to reach out directly through any of the channels below.</p>
+                        </div>
+                        
+                        <a href="mailto:kishorboll2004@gmail.com" class="info-card">
+                            <div class="info-icon"><i class="far fa-envelope"></i></div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <p>kishorboll2004@gmail.com</p>
+                            </div>
+                        </a>
+                        
+                        <a href="tel:+918978255855" class="info-card">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-content">
+                                <h4>Phone</h4>
+                                <p>+91 8978 255 855</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.linkedin.com/in/nanda-kishor-bollineni" target="_blank" class="info-card">
+                            <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="info-content">
+                                <h4>LinkedIn</h4>
+                                <p>Connect with me</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://github.com/NandakishorBollineni" target="_blank" class="info-card">
+                            <div class="info-icon"><i class="fab fa-github"></i></div>
+                            <div class="info-content">
+                                <h4>GitHub</h4>
+                                <p>View my repositories</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center" style="padding: 2rem 0; border-top: 1px solid var(--glass-border); color: var(--text-secondary); margin-top: 4rem;">
+            <p>&copy; 2026 Bollineni Nanda Kishor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
