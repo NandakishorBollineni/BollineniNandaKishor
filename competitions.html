@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!--
+  Copyright (c) 2026 Bollineni Nanda Kishor. All rights reserved.
+  No permission is granted to copy, modify, distribute or use this file, in
+  whole or in part, without prior written permission from the copyright holder.
+  Contact: kishorboll2004@gmail.com
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competitions | Bollineni Nanda Kishor</title>
+    <meta name="description" content="Competition and hackathon entries by Bollineni Nanda Kishor: leaderboard ranks and scores, the organiser page for each, and the code or live demo where it is public.">
+    <meta property="og:title" content="Competitions | Bollineni Nanda Kishor">
+    <meta property="og:description" content="Leaderboard entries and hackathon submissions, each linked to the organiser's page and to the code or demo where it is public.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bollineni-nanda-kishor.vercel.app/competitions.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Competitions page only */
+        .comp-page {
+            padding-top: 140px;
+        }
+
+        .comp-intro {
+            max-width: 68ch;
+            margin: 0 auto 3.5rem auto;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 1.02rem;
+            line-height: 1.7;
+        }
+
+        .comp-group-title {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin: 0 0 0.35rem 0;
+        }
+
+        .comp-group-sub {
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .comp-group + .comp-group {
+            margin-top: 4rem;
+        }
+
+        .comp-organiser {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            letter-spacing: 0.01em;
+            margin-bottom: 0.85rem;
+        }
+
+        .comp-rank {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1;
+            background: linear-gradient(90deg, var(--accent-purple), var(--accent-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .comp-metric {
+            color: var(--text-primary);
+            font-size: 0.85rem;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .comp-status {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .comp-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem 0.9rem;
+        }
+
+        .comp-link {
+            color: var(--accent-purple);
+            font-size: 0.82rem;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(192, 132, 252, 0.35);
+            transition: all var(--transition);
+        }
+
+        .comp-link:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        .comp-note {
+            margin-top: 3.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            line-height: 1.7;
+            max-width: 80ch;
+        }
+
+        @media screen and (max-width: 768px) {
+            .comp-page {
+                padding-top: 110px;
+            }
+
+            .comp-links {
+                justify-content: flex-start;
+            }
+
+            .comp-intro {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BNK.</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#experience">Experience</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Work</a></li>
+                <li><a href="competitions.html" style="color: var(--text-primary);">Competitions</a></li>
+                <li><a href="index.html#education">Education</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="https://drive.google.com/uc?export=download&id=1eZuD8srEj8O_IFRdyLDs9fGE9B83KYp2" target="_blank" rel="noopener" class="nav-resume-btn" download>Resume</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="comp-page">
+        <section class="section-padding" style="padding-top: 2rem;">
+            <div class="container">
+                <h1 class="section-title text-center">Competitions</h1>
+                <div class="title-underline"></div>
+                <p class="comp-intro">Leaderboard entries and hackathon submissions. Every row links to the organiser's own page, and to the repository or live demo where it is public, so the work can be checked without taking my word for it.</p>
+
+                <div class="comp-group">
+                    <h2 class="comp-group-title">On a leaderboard</h2>
+                    <p class="comp-group-sub">Scored entries, with the rank held on the date shown.</p>
+                    <div class="works-list">
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/" target="_blank" rel="noopener">Where the Wild Features Are</a></h3>
+                                <p class="comp-organiser">K-12 AI Infrastructure Program (Digital Promise), platform run by DrivenData &middot; closes 20 January 2027</p>
+                                <p class="work-desc">An entry that predicts a child's end-of-year reading score from their beginning-of-year literacy screening audio and scores. The leaderboard measures predictive accuracy; the prizes are judged on the write-up.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-rank">#420</span>
+                                <span class="comp-metric">Public R&sup2; 0.3450</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/" target="_blank" rel="noopener">Competition page</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge" target="_blank" rel="noopener">TelcoRetrieve Challenge: Unlocking Telco Knowledge</a></h3>
+                                <p class="comp-organiser">ITU, on Zindi &middot; closes 13 January 2027</p>
+                                <p class="work-desc">A retrieval system that answers questions about telecom standards from the published specifications, scored on how accurate the answer is and on how few tokens it costs to give.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-rank">#674</span>
+                                <span class="comp-metric">Score 0.802924389</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge" target="_blank" rel="noopener">Competition page</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge" target="_blank" rel="noopener">Backpropagation-Free Challenge</a></h3>
+                                <p class="comp-organiser">VIDRAFT / FINAL-Bench, on Hugging Face &middot; closes 31 March 2027</p>
+                                <p class="work-desc">Training corpora built for the challenge's per-domain tasks. Each entry is scored on the model trained from the corpus it submits, so the corpus is the work.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-rank">#121</span>
+                                <span class="comp-metric">Best score 0.85</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge" target="_blank" rel="noopener">Competition page</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="comp-group">
+                    <h2 class="comp-group-title">Submitted, awaiting results</h2>
+                    <p class="comp-group-sub">Judged entries. No public leaderboard score for these yet.</p>
+                    <div class="works-list">
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/" target="_blank" rel="noopener">NFL Big Data Bowl 2027, University track</a></h3>
+                                <p class="comp-organiser">NFL, on Kaggle &middot; write-up accepted &middot; closes 7 January 2027</p>
+                                <p class="work-desc">A write-up on what Combine sensor tracking says about a player's regular-season performance, submitted to the judged University track of the competition.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-status">Awaiting judging</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/" target="_blank" rel="noopener">Competition page</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://devpost.com/software/crosscheck-nqzyw9" target="_blank" rel="noopener">Crosscheck, Zyrelyx Global AI Hackathon</a></h3>
+                                <p class="comp-organiser">Zyrelyx, on Devpost &middot; submitted &middot; closed 31 December 2026</p>
+                                <p class="work-desc">A multi-agent research system where no claim ships without a source. A planner splits the question into sub-questions, retrieval pulls the passages, and an answer agent writes claims that each cite the passage ids they came from. A separate audit agent sees only the passage and must return the exact quote it relied on, and four deterministic checks re-verify the model, so a fabricated quote fails the claim. Failed claims get one repair round, and the run withholds the answer rather than ship an unsupported one.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-status">Awaiting judging</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://devpost.com/software/crosscheck-nqzyw9" target="_blank" rel="noopener">Submission</a>
+                                    <a class="comp-link" href="https://crosscheck-orchestrator.vercel.app" target="_blank" rel="noopener">Live demo</a>
+                                    <a class="comp-link" href="https://github.com/NandakishorBollineni/crosscheck-orchestrator" target="_blank" rel="noopener">Code</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://www.hackerearth.com/community/challenges/hackathon/contextcon-remember-everything/" target="_blank" rel="noopener">Promise Ledger, ContextCon: Remember Everything</a></h3>
+                                <p class="comp-organiser">Meko with YugabyteDB, on HackerEarth &middot; project published &middot; closes 17 January 2027</p>
+                                <p class="work-desc">A support agent whose memory stores the state of each promise rather than the sentence it said, so a refund that finance later withdrew is never confirmed as on its way. Each memory row is one event about one promise, and the newest event decides whether that promise is active, withdrawn, fulfilled or superseded. A contradicting record can be added on the page, and the answer changes because the state changed, not because the code did.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-status">Awaiting judging</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://www.hackerearth.com/community/challenges/hackathon/contextcon-remember-everything/" target="_blank" rel="noopener">Hackathon page</a>
+                                    <a class="comp-link" href="https://promise-ledger-yop8.onrender.com" target="_blank" rel="noopener">Live demo</a>
+                                    <a class="comp-link" href="https://github.com/NandakishorBollineni/promise-ledger" target="_blank" rel="noopener">Code</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="work-row">
+                            <div class="work-main">
+                                <h3 class="work-title"><a href="https://github.com/NandakishorBollineni/wordkeeper" target="_blank" rel="noopener">Wordkeeper, Genisys '27</a></h3>
+                                <p class="comp-organiser">E-Cell, MNIT Jaipur, E-Summit '27 &middot; problem statement 04, autonomous support resolution &middot; round 1 deck submitted</p>
+                                <p class="work-desc">A support agent that reads the current state of a promise from an event-sourced, hash-chained ledger before it writes a reply, so a withdrawn promise cannot be described as live and a refund already paid cannot be paid twice. Guardrail rules run in code on the finished sentence: no guarantee, no date and no amount that is not on record. Writes to the CRM carry an idempotency key and are read back, and a failed write is reported as unconfirmed instead of as success.</p>
+                            </div>
+                            <div class="work-meta">
+                                <span class="comp-status">Awaiting judging</span>
+                                <div class="comp-links">
+                                    <a class="comp-link" href="https://nandakishorbollineni.github.io/wordkeeper/" target="_blank" rel="noopener">Live demo</a>
+                                    <a class="comp-link" href="https://github.com/NandakishorBollineni/wordkeeper" target="_blank" rel="noopener">Code</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <p class="comp-note">Ranks and scores above were read from the organiser pages on 1 January 2027, and are the ones held on that date while a challenge is still open. Where a repository is private, the public record of that entry is the leaderboard row and the organiser's page.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center" style="padding: 2rem 0; border-top: 1px solid var(--glass-border); color: var(--text-secondary); margin-top: 4rem;">
+            <p>&copy; 2026 Bollineni Nanda Kishor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

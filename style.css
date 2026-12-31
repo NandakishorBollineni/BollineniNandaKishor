@@ -1149,3 +1149,14 @@ a {
     color: #c084fc;
     transform: translate(2px, -2px);
 }
+
+/* Nav has eight items with the Competitions page; keep it on one line on smaller desktops */
+@media screen and (max-width: 1200px) {
+    .nav-links {
+        gap: 1.15rem;
+    }
+
+    .nav-links a {
+        font-size: 0.84rem;
+    }
+}
